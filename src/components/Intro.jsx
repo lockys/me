@@ -16,14 +16,11 @@ const IntroContainer = styled.div`
 const ProfileImage = styled.img`
   width: 33%;
   height: auto;
-  transition: background-color 0.3s ease-in-out, filter 0.3s ease-in-out;
-  border-radius: 5px;
-  background-color: ${({ theme }) => theme.highlightBg};
+  transition: filter 0.3s ease-in-out;
   cursor: pointer;
   filter: grayscale(100%);
 
   &:hover {
-    background-color: ${({ theme }) => theme.highlightBgHover};
     filter: grayscale(0%);
   }
 

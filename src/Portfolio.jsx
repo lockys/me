@@ -48,7 +48,6 @@ const SCMobileAvatar = styled.img`
   display: none;
   width: 60px;
   height: 60px;
-  border-radius: 50%;
   object-fit: cover;
   filter: grayscale(100%);
 
